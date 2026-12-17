@@ -17,7 +17,7 @@ L'objectif est d'identifier les gènes dont l'expression varie entre les deux co
 | [Cacao Gene Atlas](https://www.ncbi.nlm.nih.gov/bioproject/936437) | Jeu de données RNA-seq public du laboratoire Guiltinan-Maximova (Penn State) |
 | BioProject | `PRJNA933172` |
 | Matrice de comptages | Fichier `Additional_File_6._Replicate_Count_Data_and_Metadata.xlsx` téléchargé depuis Dryad |
-| Métadonnées des runs | `cacao-runinfo.csv` |
+| Métadonnées des runs | `data/metadata/cacao-runinfo.csv` |
 
 Les fichiers bruts et les matrices de comptages, volumineux, ne sont pas versionnés dans Git. Ils doivent être placés dans `data/raw/` après téléchargement.
 
@@ -27,8 +27,9 @@ Les fichiers bruts et les matrices de comptages, volumineux, ne sont pas version
 .
 ├── data/
 │   ├── raw/           # données sources, non versionnées
+│   ├── metadata/      # métadonnées versionnées des bibliothèques RNA-seq
 │   └── processed/     # jeux de données générés, non versionnés
-├── docs/              # documentation du projet
+├── docs/              # documentation et notes de travail
 ├── results/           # tableaux et figures générés, non versionnés
 ├── scripts/           # scripts d'analyse reproductibles
 ├── cacao-runinfo.csv  # métadonnées des runs SRA

@@ -9,10 +9,6 @@ results/*
 # Copies locales des données sources
 *.xlsx
 ~$*.xlsx
-doi_10_5061_dryad_0k6djhb59__v20240627/
-
-# Brouillons locaux remplacés par la page d'accueil
-redaction.md
 
 # Fichiers système et environnements
 .DS_Store
