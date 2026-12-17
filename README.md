@@ -2,6 +2,10 @@
 
 ### Réanalyse RNA-seq du *Cacao Gene Atlas* à 5 h
 
+Dans ce projet, je réanalyse des données RNA-seq publiques du cacaoyer (*Theobroma cacao*) pour étudier la réponse des feuilles au déficit hydrique. Je compare deux conditions expérimentales — plants arrosés et plants privés d'arrosage — afin d'identifier les gènes dont l'expression varie face au manque d'eau.
+
+Ce travail me permet de mettre en pratique la préparation de données transcriptomiques, l'analyse d'expression différentielle et l'interprétation biologique de résultats RNA-seq dans un contexte de biologie végétale.
+
 ![Cabosse et feuilles de cacaoyer](assets/cacao-drought-hero.png)
 
 *Image d'illustration — cabosse et feuilles de cacaoyer ; elle ne représente pas les échantillons étudiés.*
