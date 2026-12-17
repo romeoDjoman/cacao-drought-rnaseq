@@ -1,0 +1,22 @@
+# Données volumineuses ou générées localement
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
+
+# Copies locales des données sources
+*.xlsx
+~$*.xlsx
+doi_10_5061_dryad_0k6djhb59__v20240627/
+
+# Brouillons locaux remplacés par la page d'accueil
+redaction.md
+
+# Fichiers système et environnements
+.DS_Store
+.Rhistory
+.RData
+.venv/
+__pycache__/
